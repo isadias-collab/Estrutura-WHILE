@@ -1,4 +1,4 @@
-# Estrutura-WHILE# 🔐 Sistema de Segurança com Bloqueio - Cyber-SENAI
+#🔐 Sistema de Segurança com Bloqueio - Cyber-SENAI
 
 Projeto desenvolvido como atividade prática (Aula 10.2) com foco em lógica de programação utilizando **JavaScript**, **HTML** e **CSS**.
 
